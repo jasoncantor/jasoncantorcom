@@ -1,0 +1,146 @@
+<!doctype html>
+<!-- Chooser page for the 3 portfolio design samples -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Jason Cantor — Design Samples</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0B0E14;
+    --surface: #121722;
+    --surface-2: #1A2130;
+    --hairline: #26303F;
+    --text: #E6EBF2;
+    --muted: #8A97A8;
+    --red: #E23B52;
+    --green: #3FB682;
+    --font: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--font);
+    background:
+      radial-gradient(circle at 15% 0%, rgba(28,58,102,0.35), transparent 40%),
+      radial-gradient(circle at 90% 100%, rgba(226,59,82,0.12), transparent 45%),
+      var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
+    padding: clamp(32px, 6vw, 80px) 24px;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    color: var(--red);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-size: clamp(1.9rem, 5vw, 3rem);
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+  .lede {
+    color: var(--muted);
+    max-width: 60ch;
+    margin-bottom: 48px;
+    font-size: clamp(1rem, 2vw, 1.12rem);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  @media (min-width: 760px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+  .card {
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(170deg, rgba(255,255,255,0.02), rgba(28,58,102,0.10));
+    border: 1px solid var(--hairline);
+    border-radius: 14px;
+    padding: 24px;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+  }
+  .card:hover {
+    border-color: var(--red);
+    transform: translateY(-3px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.4);
+  }
+  .card:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+  .num { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); margin-bottom: 16px; }
+  .card h2 { font-size: 1.25rem; letter-spacing: -0.01em; margin-bottom: 8px; }
+  .tagline { color: var(--red); font-family: var(--mono); font-size: 0.78rem; margin-bottom: 14px; }
+  .card p { color: var(--muted); font-size: 0.92rem; flex: 1; }
+  .meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    color: var(--muted);
+    border: 1px solid var(--hairline);
+    border-radius: 6px;
+    padding: 4px 8px;
+  }
+  .open {
+    margin-top: 18px;
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    color: var(--text);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .open::after { content: '→'; color: var(--red); transition: transform .2s ease; }
+  .card:hover .open::after { transform: translateX(4px); }
+  footer { margin-top: 48px; color: var(--muted); font-family: var(--mono); font-size: 0.78rem; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="eyebrow">jasoncantor.com · redesign / 3 directions</p>
+    <h1>Pick a direction</h1>
+    <p class="lede">Three rendered concepts for the new site, each built with your real resume content. Click in, try the signature interaction, then tell me which one (or which blend) to build for real.</p>
+
+    <div class="grid">
+      <a class="card" href="stdio.html">
+        <span class="num">01 / recommended</span>
+        <h2>stdio</h2>
+        <span class="tagline">the forward-deployed console</span>
+        <p>The site behaves like a precise internal tool you'd ship. Monospace, a real ⌘K command palette, projects as expandable records, honest telemetry. Try pressing ⌘K (or Ctrl+K).</p>
+        <div class="meta"><span class="chip">dark + light</span><span class="chip">⌘K palette</span><span class="chip">mono</span></div>
+        <span class="open">Open sample</span>
+      </a>
+
+      <a class="card" href="field-manual.html">
+        <span class="num">02 / rarest look</span>
+        <h2>The Field Manual</h2>
+        <span class="tagline">editorial broadsheet</span>
+        <p>Warm-paper editorial typography, oversized confident serif, a single ink-red accent. Selected Work is a numbered index that typesets itself open when you click a row.</p>
+        <div class="meta"><span class="chip">warm paper</span><span class="chip">editorial serif</span><span class="chip">1 red accent</span></div>
+        <span class="open">Open sample</span>
+      </a>
+
+      <a class="card" href="forward-deploy.html">
+        <span class="num">03 / boldest signal</span>
+        <h2>Forward Deploy</h2>
+        <span class="tagline">deployed-agent landing</span>
+        <p>Glossy dark AI-product landing. The hero auto-runs a synthetic "agent run" — a prompt resolves into a donor profile with eval ticks and a ticking cost meter. Hit "Replay run".</p>
+        <div class="meta"><span class="chip">dark</span><span class="chip">navy + cyan</span><span class="chip">agent demo</span></div>
+        <span class="open">Open sample</span>
+      </a>
+    </div>
+
+    <footer>All three use synthetic/illustrative data where labeled · no live API calls · self-contained static HTML</footer>
+  </div>
+</body>
+</html>
