@@ -10,7 +10,7 @@ export function Contact({ email }: { email: string }) {
           <span className="avail">
             <span className="live-dot" aria-hidden="true" /> Available for opportunities
           </span>
-          <h2 id="contact-h">Let’s build something honest.</h2>
+          <h2 id="contact-h">Let’s build something.</h2>
           <p>
             I own custom AI products end-to-end: discovery → deployment → documentation → training
             → monitoring → iteration.
