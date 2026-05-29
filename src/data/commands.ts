@@ -1,6 +1,5 @@
 import type { Command } from '../types'
-
-const EMAIL = 'hi@jasoncantor.com'
+import { EMAIL } from './contact'
 
 /** Command-palette entries. `run` receives its callbacks at invocation time. */
 export const COMMANDS: Command[] = [
