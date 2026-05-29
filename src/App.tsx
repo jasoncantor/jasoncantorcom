@@ -14,8 +14,7 @@ import { useAgentRun } from './hooks/useAgentRun'
 import { useCommandPalette } from './hooks/useCommandPalette'
 import { copyText } from './hooks/useCopyEmail'
 import { COMMANDS, EGG } from './data/commands'
-
-const EMAIL = 'hi@jasoncantor.com'
+import { EMAIL, SOCIAL_LINKS } from './data/contact'
 
 function App() {
   const { theme, toggleTheme } = useTheme()
@@ -57,7 +56,7 @@ function App() {
         <WhatIBuild agent={agent} />
         <Capabilities />
         <FieldNote />
-        <Contact email={EMAIL} />
+        <Contact email={EMAIL} socialLinks={SOCIAL_LINKS} />
       </main>
       <Footer />
       <CommandPalette palette={palette} />
