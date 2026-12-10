@@ -58,6 +58,7 @@ section + section { border-top: 0; }
 .brand-monogram > span { color: var(--accent); margin-left: 4px; font-weight: 400; }
 .topnav { gap: 24px; }
 .topnav a, .topnav button { font: 500 12px/1.5 var(--sans); letter-spacing: 0; border-radius: 0; padding: 10px 0; color: var(--ink); }
+.topnav > a { white-space: nowrap; }
 .topnav > a:hover { color: var(--accent); background: none; }
 .nav-contact span { margin-left: 8px; color: var(--accent); }
 .nav-divider { height: 22px; width: 1px; background: var(--line); }
@@ -144,7 +145,7 @@ section + section { border-top: 0; }
 .agent-run .mini-out { border-radius: 0; background: var(--bg); box-shadow: 7px 7px 0 var(--panel); }
 .mini-out-head { padding: 16px; flex-wrap: wrap; row-gap: 12px; font-size: 10px; }
 .mini-out-head .providers { margin-left: auto; }
-.mini-out-head .illustrative { flex-basis: 100%; text-align: right; font-size: 8px; color: var(--ink-muted); }
+.mini-out-head .illustrative { flex-basis: 100%; text-align: right; font-size: 8px; line-height: 1.5; white-space: normal; color: var(--ink-muted); }
 .mini-out-head .prov { font-size: 8px; }
 .run-console { padding: 22px 18px; }
 .run-console .prompt-line { font-size: 11px; line-height: 1.9; }
@@ -268,7 +269,6 @@ footer.foot { border-top: 1px solid var(--line); padding: 24px 0; text-align: le
   .mini-out-head { padding: 15px 12px; }
   .mini-out-head .providers { gap: 5px; }
   .mini-out-head .prov { font-size: 7px; }
-  .mini-out-head .illustrative { font-size: 7px; }
   .run-console { padding: 18px 14px; }
   .run-console .prompt-line { font-size: 10px; }
   .run-step { font-size: 9px; }
@@ -300,6 +300,8 @@ footer.foot { border-top: 1px solid var(--line); padding: 24px 0; text-align: le
   .brand-monogram { font-size: 22px; }
   .brand { gap: 9px; }
   .topnav { gap: 4px; }
+  .topbar-inner { gap: 10px; }
+  .topnav .nav-contact { font-size: 10px; }
   .nav-contact span { margin-left: 2px; }
   .intro-kicker { font-size: 7px; }
   .intro h1 { font-size: 56px; }
@@ -316,7 +318,7 @@ footer.foot { border-top: 1px solid var(--line); padding: 24px 0; text-align: le
   .current-role p { font-size: 10px; }
   .demo-label { font-size: 7px; }
   .mini-out-head .providers { width: 100%; margin-left: 0; }
-  .mini-out-head .illustrative { text-align: left; font-size: 6px; }
+  .mini-out-head .illustrative { text-align: left; }
   .contact-shell h2 { font-size: 35px; }
   .email-link { font-size: 20px; }
 }
