@@ -1,27 +1,23 @@
-import { CAPABILITIES } from './data/capabilities'
 import { EMAIL, SOCIAL_LINKS } from './data/contact'
 
 const WORK = [
   {
     number: '01',
-    title: 'Research with something behind it.',
+    title: 'AI & agents',
     description:
-      'AI agents that turn messy information into structured profiles, cited sources, and clear next steps. Built to help people make decisions, not give them more tabs to open.',
-    detail: 'Grounded research · LLM agents · Evaluation',
+      'Research tools that turn messy information into cited sources, structured answers, and clear next steps.',
   },
   {
     number: '02',
-    title: 'Less busywork. More useful work.',
+    title: 'Automation',
     description:
-      'AI-vision and automation workflows that turn raw inputs into repeatable reporting. Internal tools designed around the people who actually use them.',
-    detail: 'AI vision · Workflow automation · Reporting',
+      'AI-vision and workflow systems that replace repetitive tasks with reliable reporting.',
   },
   {
     number: '03',
-    title: 'Built to work beyond the demo.',
+    title: 'Deployment',
     description:
-      'Systems deployed behind SSO, with evaluation checks and per-run cost tracking. I stay with the work through documentation, training, monitoring, and iteration.',
-    detail: 'Deployment · Cost monitoring · Adoption',
+      'From discovery to rollout: SSO, evaluation, cost tracking, documentation, and training.',
   },
 ]
 
@@ -76,7 +72,7 @@ function App() {
               <a className="hero-work-link" href="#work">
                 <span>
                   <span className="hero-work-label">What I do</span>
-                  <span className="hero-work-title">AI systems &amp; deployment</span>
+                  <span className="hero-work-title">AI systems &amp; software</span>
                 </span>
                 <span className="circle-arrow"><Arrow /></span>
               </a>
@@ -85,20 +81,15 @@ function App() {
                   <path d="M15.5 8c0 4-5.5 9-5.5 9S4.5 12 4.5 8a5.5 5.5 0 1 1 11 0Z" stroke="currentColor" strokeWidth="1.4" />
                   <circle cx="10" cy="8" r="1.8" stroke="currentColor" strokeWidth="1.4" />
                 </svg>
-                Based in Tucson, Arizona
+                Tucson, Arizona
               </figcaption>
             </figure>
-            <p className="hero-current">Currently building at <strong>Arizona Athletics</strong></p>
           </section>
 
           <section className="work-section content-width" id="work" aria-labelledby="work-heading">
             <div className="section-intro">
               <p className="eyebrow">What I build</p>
-              <h2 id="work-heading">Complicated problems.<br />Straightforward tools.</h2>
-              <p>
-                From the first conversation to the day-to-day operation,
-                I own the whole process. Here’s what that looks like.
-              </p>
+              <h2 id="work-heading">AI, built to be useful.</h2>
             </div>
 
             <div className="work-list">
@@ -108,73 +99,36 @@ function App() {
                   <h3>{item.title}</h3>
                   <div className="work-description">
                     <p>{item.description}</p>
-                    <p className="work-detail">{item.detail}</p>
                   </div>
                 </article>
               ))}
             </div>
             <p className="work-note">
-              Most of this work is internal to Arizona Athletics and isn’t publicly shareable.
-              {' '}For public code, <a href={SOCIAL_LINKS[0].href}>find me on GitHub <Arrow diagonal /></a>.
+              Much of my work is internal. <a href={SOCIAL_LINKS[0].href}>Public projects on GitHub <Arrow diagonal /></a>.
             </p>
           </section>
 
           <section className="about-section" id="about" aria-labelledby="about-heading">
             <div className="content-width about-grid">
               <div className="about-intro">
-                <p className="eyebrow">A little background</p>
-                <h2 id="about-heading">Technology is only{' '}<br />half the job.</h2>
+                <p className="eyebrow">About</p>
+                <h2 id="about-heading">A bit about me.</h2>
+              </div>
+
+              <div className="about-copy">
                 <p>
-                  The other half is understanding what people need,
-                  helping them use what you build, and being there when something breaks.
+                  I’ve built internal AI tools at Arizona Athletics, supporting 250+ staff.
+                  Before that, I directed archery programs for 1,000+ campers and staff
+                  at Camp Sea Gull &amp; Camp Seafarer.
                 </p>
                 <a className="text-link" href={SOCIAL_LINKS[1].href}>More on LinkedIn <Arrow diagonal /></a>
               </div>
-
-              <div className="experience-list">
-                <article className="experience">
-                  <p className="experience-date">September 2022 — Present</p>
-                  <h3>Arizona Athletics</h3>
-                  <p className="experience-role">AI Systems &amp; Deployment</p>
-                  <p>
-                    Building and deploying internal AI systems while supporting
-                    more than 250 staff. Discovery, development, rollout, and everything after.
-                  </p>
-                </article>
-                <article className="experience">
-                  <p className="experience-date">2021 — 2023 · Arapahoe, NC</p>
-                  <h3>Camp Sea Gull &amp; Camp Seafarer</h3>
-                  <p className="experience-role">Archery Program Director &amp; Instructor</p>
-                  <p>
-                    Directed archery operations for 1,000+ campers and staff,
-                    trained counselors, and ran safety and escalation protocols.
-                    Different setting. Same responsibility to the people using the system.
-                  </p>
-                </article>
-              </div>
-            </div>
-          </section>
-
-          <section className="capabilities-section content-width" id="capabilities" aria-labelledby="capabilities-heading">
-            <div className="capabilities-heading">
-              <p className="eyebrow">The toolkit</p>
-              <h2 id="capabilities-heading">What I work with.</h2>
-            </div>
-            <div className="capabilities-grid">
-              {CAPABILITIES.map((group) => (
-                <div className="capability" key={group.index}>
-                  <h3>{group.title}</h3>
-                  <p>{group.items.join(', ')}.</p>
-                </div>
-              ))}
             </div>
           </section>
 
           <section className="contact-section" id="contact" aria-labelledby="contact-heading">
             <div className="content-width">
-              <p className="eyebrow">Let’s talk</p>
-              <h2 id="contact-heading">Have something in mind?</h2>
-              <p>I’m available for opportunities. Start with a hello.</p>
+              <h2 id="contact-heading">Say hello.</h2>
               <a className="email-link" href={`mailto:${EMAIL}`}>{EMAIL}<Arrow diagonal /></a>
               <nav aria-label="Social profiles" className="social-links">
                 {SOCIAL_LINKS.map((link) => (
@@ -192,7 +146,7 @@ function App() {
           <a className="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
         </div>
         <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} Jason Cantor · Tucson, Arizona</p>
+          <p>© {new Date().getFullYear()} Jason Cantor</p>
           <p className="photo-credit">
             Photo: <a href="https://www.pexels.com/photo/majestic-mountains-and-saguaros-in-tucson-desert-37019457/">Lindsey Willard / Pexels</a>
           </p>
