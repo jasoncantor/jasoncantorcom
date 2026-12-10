@@ -99,7 +99,8 @@ section + section { border-top: 0; }
 .section-head .idx { font: 9px var(--mono); color: var(--accent); }
 .section-head h2 { font: 500 30px/1.3 var(--sans); letter-spacing: -.055em; }
 .section-head .meta { color: var(--ink-muted); font-size: 8px; letter-spacing: .03em; text-transform: none; }
-.work-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 55px; align-items: start; }
+.work-layout { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 55px; align-items: start; }
+.work-layout > * { min-width: 0; }
 .build-intro { max-width: none; margin: 0; }
 .build-lede { font-size: 27px; font-weight: 400; line-height: 1.35; letter-spacing: -.045em; color: var(--ink); margin: 0 0 20px; }
 .build-lede em { font-family: Georgia, serif; color: var(--accent); }
