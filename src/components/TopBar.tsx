@@ -11,19 +11,42 @@ export function TopBar({ theme, cmdkLabel, onToggleTheme, onOpenPalette }: Props
   return (
     <header className="topbar">
       <div className="wrap topbar-inner">
-        <a href="#hero" className="brand" aria-label="Jason Cantor — home"><span className="brand-monogram" aria-hidden="true">JC<span>/</span></span><span>Jason Cantor<span className="brand-subtitle">Engineer &amp; systems builder</span></span></a>
+        <a href="#hero" className="brand" aria-label="Jason Cantor — home">
+          <svg className="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="2" y="3" width="20" height="18" rx="3" stroke="currentColor" strokeWidth="1.6" />
+            <path d="M6 9l3 3-3 3M11 15h6" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+          <span>jason@web</span>
+          <span className="path">:~/portfolio</span>
+        </a>
         <nav className="topnav" aria-label="Primary">
-          <a href="#work" className="nav-work">Work</a>
-          <a href="#capabilities" className="desktop-only">Toolkit</a>
-          <a href="#contact" className="nav-contact">Get in touch <span aria-hidden="true">↗</span></a>
-          <span className="nav-divider" aria-hidden="true" />
-          <button type="button" className="cmdk-hint" onClick={onOpenPalette} aria-label={`Open command palette (${cmdkLabel})`} aria-haspopup="dialog" aria-controls="paletteOverlay">
+          <a href="#work" className="desktop-only">build</a>
+          <a href="#capabilities" className="desktop-only">capabilities</a>
+          <a href="#contact" className="desktop-only">contact</a>
+          <button
+            type="button"
+            className="cmdk-hint"
+            onClick={onOpenPalette}
+            aria-haspopup="dialog"
+            aria-controls="paletteOverlay"
+          >
+            <span className="hint-label">command</span>
             <kbd>{cmdkLabel}</kbd>
-            <svg className="command-search" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" strokeWidth="1.5" /><path d="m16 16 5 5" stroke="currentColor" strokeWidth="1.5" /></svg>
           </button>
-          <button type="button" className="theme-btn" onClick={onToggleTheme} aria-label="Toggle color theme" aria-pressed={theme === 'light'}>
-            <svg className="moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 109.8 9.8z" stroke="currentColor" strokeWidth="1.5" /></svg>
-            <svg className="sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" strokeWidth="1.5" /><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5" stroke="currentColor" strokeWidth="1.5" /></svg>
+          <button
+            type="button"
+            className="theme-btn"
+            onClick={onToggleTheme}
+            aria-label="Toggle color theme"
+            aria-pressed={theme === 'light'}
+          >
+            <svg className="moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1111.2 3a7 7 0 109.8 9.8z" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
+            </svg>
+            <svg className="sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2" stroke="currentColor" strokeWidth="1.6" />
+              <path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8L6 18M18 6l1.8-1.8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+            </svg>
           </button>
         </nav>
       </div>

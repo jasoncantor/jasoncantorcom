@@ -2,10 +2,14 @@ export function FieldNote() {
   return (
     <section id="prior" aria-labelledby="prior-h">
       <div className="wrap">
+        <div className="section-head">
+          <span className="idx">§ 03</span>
+          <h2 id="prior-h">Field note</h2>
+          <span className="meta label">operations &amp; training at scale</span>
+        </div>
         <div className="fieldnote">
-          <div><div className="fieldnote-label">03 / A NOTE FROM THE FIELD</div>
-          <h3 id="prior-h">People first.<br /><span>Systems second.</span></h3></div>
-          <div>
+          <div className="label">// before the terminal</div>
+          <h3>Running operations for 1,000+ people, in the field.</h3>
           <p>
             As Archery Program Director at Camp Sea Gull &amp; Camp Seafarer, I directed archery
             operations for 1,000+ campers and staff, trained counselors, and ran the safety and
@@ -14,7 +18,6 @@ export function FieldNote() {
           </p>
           <div className="meta-line">
             Archery Program Director &amp; Instructor · Arapahoe, NC · 2021–2023
-          </div>
           </div>
         </div>
       </div>

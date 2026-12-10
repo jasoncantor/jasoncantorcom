@@ -8,7 +8,6 @@ import '@fontsource/jetbrains-mono/400.css'
 import '@fontsource/jetbrains-mono/500.css'
 import '@fontsource/jetbrains-mono/600.css'
 import './styles/index.css'
-import './styles/systems.css'
 import App from './App.tsx'
 
 createRoot(document.getElementById('root')!).render(

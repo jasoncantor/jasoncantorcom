@@ -32,25 +32,28 @@ export function Contact({
     <section id="contact" aria-labelledby="contact-h">
       <div className="wrap">
         <div className="contact-shell">
-          <div className="contact-intro">
           <span className="avail">
             <span className="live-dot" aria-hidden="true" /> Available for opportunities
           </span>
-          <h2 id="contact-h">Got a hard problem?<br /><span>Let’s build.</span></h2>
+          <h2 id="contact-h">Let's build something.</h2>
           <p>
-            Useful tools start with a conversation. If you’re building something that makes people’s work better, I’d love to hear about it.
+            I own custom AI products end-to-end: discovery → deployment → documentation → training
+            → monitoring → iteration.
           </p>
-          </div>
-          <div className="contact-details">
           <div className="contact-actions">
-            <a className="email-link" href={`mailto:${email}`}>
-              {email}<span aria-hidden="true">↗</span>
+            <a className="btn primary" href={`mailto:${email}`}>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" strokeWidth="1.7" />
+                <path d="M4 7l8 6 8-6" stroke="currentColor" strokeWidth="1.7" />
+              </svg>
+              {email}
             </a>
-            <button className="copy-email" type="button" onClick={copy} aria-label="Copy email address">
+            <button className="btn" type="button" onClick={copy}>
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" strokeWidth="1.7" />
                 <path d="M5 15V5a2 2 0 012-2h10" stroke="currentColor" strokeWidth="1.7" />
               </svg>
+              copy email
             </button>
           </div>
           <div className={`copy-flash mono ${message ? 'show' : ''}`} role="status" aria-live="polite">
@@ -66,11 +69,10 @@ export function Contact({
                 aria-label={`${link.label} profile`}
               >
                 <SocialIcon name={link.icon} />
-                {link.label}<span className="social-arrow" aria-hidden="true">↗</span>
+                {link.text}
               </a>
             ))}
           </nav>
-          </div>
         </div>
       </div>
     </section>

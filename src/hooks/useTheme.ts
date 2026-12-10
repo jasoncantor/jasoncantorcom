@@ -23,7 +23,7 @@ export function useTheme(): { theme: Theme; toggleTheme: () => void } {
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme)
     const meta = document.querySelector('meta[name="theme-color"]')
-    if (meta) meta.setAttribute('content', theme === 'light' ? '#f7f9fc' : '#10141d')
+    if (meta) meta.setAttribute('content', theme === 'light' ? '#F5F2EC' : '#0B0E14')
   }, [theme])
 
   useEffect(() => {

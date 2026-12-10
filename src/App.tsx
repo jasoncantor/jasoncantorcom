@@ -45,15 +45,14 @@ function App() {
 
   return (
     <>
-      <a className="skip-link" href="#main">Skip to content</a>
       <TopBar
         theme={theme}
         cmdkLabel={cmdkLabel}
         onToggleTheme={toggleTheme}
         onOpenPalette={palette.open}
       />
-      <main id="main" tabIndex={-1}>
-        <Hero />
+      <main>
+        <Hero reducedMotion={reducedMotion} cmdkLabel={cmdkLabel} onOpenPalette={palette.open} />
         <WhatIBuild agent={agent} />
         <Capabilities />
         <FieldNote />
