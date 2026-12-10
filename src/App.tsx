@@ -52,7 +52,7 @@ function App() {
         onToggleTheme={toggleTheme}
         onOpenPalette={palette.open}
       />
-      <main id="main">
+      <main id="main" tabIndex={-1}>
         <Hero />
         <WhatIBuild agent={agent} />
         <Capabilities />
