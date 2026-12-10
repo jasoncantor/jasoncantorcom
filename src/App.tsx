@@ -123,7 +123,7 @@ function App() {
             <div className="content-width about-grid">
               <div className="about-intro">
                 <p className="eyebrow">A little background</p>
-                <h2 id="about-heading">Technology is only<br />half the job.</h2>
+                <h2 id="about-heading">Technology is only{' '}<br />half the job.</h2>
                 <p>
                   The other half is understanding what people need,
                   helping them use what you build, and being there when something breaks.
