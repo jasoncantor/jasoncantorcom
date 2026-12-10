@@ -42,7 +42,10 @@ export function Hero() {
                 </button>
               ))}
             </div>
-            <div className="process-detail" id="process-detail" aria-live="polite"><h2>{step.title}</h2><p>{step.detail}</p></div>
+            <div className="process-detail" id="process-detail" aria-live="polite">
+              <h2>{step.title}</h2><p>{step.detail}</p>
+              <span className="sr-only">Input: {step.input}. Output: {step.output}.</span>
+            </div>
           </div>
         </div>
         <div className="intro-footer">
