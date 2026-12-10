@@ -16,7 +16,7 @@ export function WhatIBuild({ agent }: { agent: AgentRunState }) {
         <div className="work-layout">
           <div className="build-intro">
           <p className="build-lede">
-            From scattered information<br />to <em>clear next steps.</em>
+            From scattered information<br />to <span>clear next steps.</span>
           </p>
           <p className="work-description">I build internal tools that do the heavy lifting, so people can focus on the decisions that matter. Designed around real workflows. Owned end to end.</p>
           <div className="work-services">

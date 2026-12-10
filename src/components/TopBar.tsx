@@ -11,7 +11,7 @@ export function TopBar({ theme, cmdkLabel, onToggleTheme, onOpenPalette }: Props
   return (
     <header className="topbar">
       <div className="wrap topbar-inner">
-        <a href="#hero" className="brand" aria-label="Jason Cantor — home"><span className="brand-monogram" aria-hidden="true">jc<span>✳</span></span><span>Jason Cantor<span className="brand-subtitle">Engineer &amp; systems builder</span></span></a>
+        <a href="#hero" className="brand" aria-label="Jason Cantor — home"><span className="brand-monogram" aria-hidden="true">JC<span>/</span></span><span>Jason Cantor<span className="brand-subtitle">Engineer &amp; systems builder</span></span></a>
         <nav className="topnav" aria-label="Primary">
           <a href="#work" className="nav-work">Work</a>
           <a href="#capabilities" className="desktop-only">Toolkit</a>

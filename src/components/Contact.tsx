@@ -36,7 +36,7 @@ export function Contact({
           <span className="avail">
             <span className="live-dot" aria-hidden="true" /> Available for opportunities
           </span>
-          <h2 id="contact-h">Have a hard problem?<br /><em>Let’s make it work.</em></h2>
+          <h2 id="contact-h">Got a hard problem?<br /><span>Let’s build.</span></h2>
           <p>
             Useful tools start with a conversation. If you’re building something that makes people’s work better, I’d love to hear about it.
           </p>

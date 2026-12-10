@@ -13,43 +13,39 @@ export function Hero() {
   return (
     <section className="intro" id="hero" aria-labelledby="intro-title">
       <div className="wrap">
-        <div className="intro-kicker"><span>ENGINEERING WITH INTENTION</span><span>TUCSON, AZ <span className="location-cross">↗</span></span></div>
+        <div className="intro-kicker"><span>JASON CANTOR / AI SYSTEMS &amp; DEPLOYMENT</span><span>TUCSON, AZ <span className="location-cross">↗</span></span></div>
         <div className="intro-grid">
           <div className="intro-copy">
-            <p className="eyebrow"><span className="status-dot" /> Hi, I’m Jason. I build AI that works.</p>
-            <h1 id="intro-title">Complex systems.<br />Real people.<br /><em>Better outcomes.</em></h1>
-            <p className="intro-description">I turn messy workflows into useful AI products.<br className="wide-break" /> From the first conversation to the system your<br className="wide-break" /> team relies on every day.</p>
+            <p className="eyebrow">Less busywork. More possibility.</p>
+            <h1 id="intro-title">AI systems.<br />Built for<br /><span>real work.</span></h1>
+            <p className="intro-description">I’m Jason. I turn messy workflows into useful AI products — from the first conversation to the system your team relies on every day.</p>
             <div className="intro-actions">
-              <a className="editorial-button" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
+              <a className="primary-button" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
               <a className="text-link" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
             </div>
           </div>
           <div className="system-figure" aria-label="An interactive look at my process">
-            <div className="figure-top"><span>THE WAY I WORK</span><span>FIG. 01</span></div>
-            <div className="system-map" aria-hidden="true">
-              <div className="map-orbit orbit-outer" /><div className="map-orbit orbit-inner" />
-              <div className="map-axis horizontal" /><div className="map-axis vertical" />
-              <div className="map-center"><svg viewBox="0 0 100 100" fill="none"><path d="M50 7v86M7 50h86M19.6 19.6l60.8 60.8M19.6 80.4l60.8-60.8" stroke="currentColor" strokeWidth="13" /><circle cx="50" cy="50" r="19" fill="var(--accent)" /></svg></div>
-              <div className="map-node node-input"><span className="node-symbol">↳</span>{step.input}</div>
-              <div className="map-node node-output"><span className="status-dot" />{step.output}</div>
-              <span className="map-coord coord-top">INPUT → INTENTION</span><span className="map-coord coord-bottom">HUMAN IN THE LOOP</span>
-              <span className="map-plus plus-one">+</span><span className="map-plus plus-two">+</span>
-            </div>
+            <div className="figure-top"><span>FROM FRICTION TO FUNCTION</span><span aria-hidden="true">↗</span></div>
+            <p className="figure-heading">Good ideas.<br />Working tools.</p>
             <div className="process-tabs" role="group" aria-label="Explore my process">
               {PROCESS.map((item, index) => (
                 <button key={item.label} type="button" aria-pressed={active === index} aria-controls="process-detail" onClick={() => setActive(index)}>
-                  <span>0{index + 1}</span>{item.label}<span className="process-tab-dot" />
+                  <span className="process-number">0{index + 1}</span>
+                  <span className="process-label">{item.label}<span>{item.input}</span></span>
+                  <svg className="process-symbol" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                    {index === 0 ? <><circle cx="14" cy="14" r="8" /><path d="m20 20 7 7M14 10v8M10 14h8" /></> : index === 1 ? <><path d="m16 3 12 7-12 7L4 10 16 3ZM4 17l12 7 12-7M4 24l12 7 12-7" /></> : <><path d="M7 25 25 7M7 7h18v18" /></>}
+                  </svg>
                 </button>
               ))}
             </div>
             <div className="process-detail" id="process-detail" aria-live="polite">
               <h2>{step.title}</h2><p>{step.detail}</p>
-              <span className="sr-only">Input: {step.input}. Output: {step.output}.</span>
+              <div className="process-result"><span className="sr-only">Input: {step.input}. </span><span>OUTPUT</span><span>{step.output}</span><span aria-hidden="true">↗</span></div>
             </div>
           </div>
         </div>
         <div className="intro-footer">
-          <div className="current-role"><span className="role-mark" aria-hidden="true">A</span><div><span className="eyebrow">CURRENTLY BUILDING AT</span><p>Arizona Athletics <span>AI Systems &amp; Deployment</span></p></div></div>
+          <div className="current-role"><span className="role-mark" aria-hidden="true">AZ</span><div><span className="eyebrow">CURRENTLY BUILDING AT</span><p>Arizona Athletics <span>AI Systems &amp; Deployment</span></p></div></div>
           <div className="intro-stat"><strong>250+</strong><span>staff supported</span></div>
           <a className="scroll-cue" href="#work">A little further down <span aria-hidden="true">↓</span></a>
         </div>

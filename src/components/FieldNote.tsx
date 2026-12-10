@@ -4,7 +4,7 @@ export function FieldNote() {
       <div className="wrap">
         <div className="fieldnote">
           <div><div className="fieldnote-label">03 / A NOTE FROM THE FIELD</div>
-          <h3 id="prior-h">Good systems start<br />with <em>people.</em></h3></div>
+          <h3 id="prior-h">People first.<br /><span>Systems second.</span></h3></div>
           <div>
           <p>
             As Archery Program Director at Camp Sea Gull &amp; Camp Seafarer, I directed archery
