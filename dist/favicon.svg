@@ -1,27 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="JC icon">
-  <rect width="64" height="64" rx="14" fill="#0C234B" />
-  <text
-    x="19"
-    y="43"
-    fill="#FFFFFF"
-    font-size="32"
-    font-family="'Inter', 'Arial Black', Arial, sans-serif"
-    font-weight="700"
-    text-anchor="middle"
-    dominant-baseline="middle"
-  >
-    J
-  </text>
-  <text
-    x="43"
-    y="43"
-    fill="#AB0520"
-    font-size="32"
-    font-family="'Inter', 'Arial Black', Arial, sans-serif"
-    font-weight="700"
-    text-anchor="middle"
-    dominant-baseline="middle"
-  >
-    C
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#f6f5f0" />
+  <text x="10" y="45" fill="#242b26" font-size="39" font-family="Arial,sans-serif" letter-spacing="-4">jc</text>
+  <path d="M50 8v16M42 16h16M44 10l12 12M44 22l12-12" stroke="#b34c2d" stroke-width="3" />
 </svg>
